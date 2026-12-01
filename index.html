@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Қабылдау · Ойлау · Сөйлеу</title>
+<meta name="description" content="Қабылдау, ойлау және сөйлеу: оқушыларға, ата-аналарға, студенттерге және педагогтарға арналған интерактивті сайт.">
+<meta name="theme-color" content="#fbf6ea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,500&family=Nunito:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-role="" data-view="landing">
+<div id="defs"></div>
+
+<!-- ======================================================= HEADER -->
+<header class="hd" id="hd">
+  <div class="wrap hd-top">
+    <a class="brand" href="#" data-go="landing" aria-label="Home">
+      <span id="logo"></span>
+      <span><span class="bt" data-i="brand"></span><span class="bs" data-i="brand_s"></span></span>
+    </a>
+    <nav class="roles" id="roles" aria-label="Audience">
+      <a class="role-btn" href="#school" data-role="school"><span class="ri">🎒</span><span class="rl" data-i="r_school_s"></span></a>
+      <a class="role-btn" href="#parents" data-role="parents"><span class="ri">👨‍👩‍👧</span><span class="rl" data-i="r_parents_s"></span></a>
+      <a class="role-btn" href="#students" data-role="students"><span class="ri">🎓</span><span class="rl" data-i="r_students_s"></span></a>
+      <a class="role-btn" href="#teachers" data-role="teachers"><span class="ri">🍎</span><span class="rl" data-i="r_teachers_s"></span></a>
+    </nav>
+    <div class="tools">
+      <button type="button" class="stars" id="stars" hidden><span class="si">⭐</span><span id="stars-n">0</span></button>
+      <button type="button" class="iconbtn" id="snd" aria-pressed="true">🔊</button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="kk" aria-pressed="true">KZ</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><nav class="topnav" id="topnav" aria-label="Sections" hidden></nav></div>
+</header>
+
+<main id="top">
+
+<!-- ======================================================= LANDING -->
+<div id="landing" class="view">
+  <section class="land">
+    <div class="land-sky" id="land-sky"></div>
+    <div class="wrap">
+      <p class="eyebrow" data-i="eyebrow"></p>
+      <h1 data-i="land_h"></h1>
+      <p class="lead" data-i="land_lead"></p>
+    </div>
+  </section>
+  <section class="who">
+    <div class="wrap">
+      <h2 data-i="who_h"></h2>
+      <p class="intro" data-i="who_intro"></p>
+      <div class="rolecards">
+        <a class="rolecard" href="#school" data-r="school"><span class="rc-art" data-art="school"></span><span class="rc-body"><span class="rc-name" data-i="r_school"></span><span class="rc-d" data-i="r_school_d"></span><span class="gtags"><span class="chip" data-i="r_school_in"></span></span><span class="rc-go"><span data-i="go_in"></span> →</span></span></a>
+        <a class="rolecard" href="#parents" data-r="parents"><span class="rc-art" data-art="parents"></span><span class="rc-body"><span class="rc-name" data-i="r_parents"></span><span class="rc-d" data-i="r_parents_d"></span><span class="gtags"><span class="chip" data-i="r_parents_in"></span></span><span class="rc-go"><span data-i="go_in"></span> →</span></span></a>
+        <a class="rolecard" href="#students" data-r="students"><span class="rc-art" data-art="students"></span><span class="rc-body"><span class="rc-name" data-i="r_students"></span><span class="rc-d" data-i="r_students_d"></span><span class="gtags"><span class="chip" data-i="r_students_in"></span></span><span class="rc-go"><span data-i="go_in"></span> →</span></span></a>
+        <a class="rolecard" href="#teachers" data-r="teachers"><span class="rc-art" data-art="teachers"></span><span class="rc-body"><span class="rc-name" data-i="r_teachers"></span><span class="rc-d" data-i="r_teachers_d"></span><span class="gtags"><span class="chip" data-i="r_teachers_in"></span></span><span class="rc-go"><span data-i="go_in"></span> →</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="sec alt">
+    <div class="wrap">
+      <p class="eyebrow" data-i="three_topics"></p>
+      <h2 data-i="land_topics_h"></h2>
+      <div class="topicstrip">
+        <div class="kcard"><div class="ke">👁️</div><h3 data-i="title"></h3><p data-i="card_p_d"></p></div>
+        <div class="kcard"><div class="ke">💡</div><h3 data-i="k_title"></h3><p data-i="card_t_d"></p></div>
+        <div class="kcard"><div class="ke">🗣️</div><h3 data-i="sp_title"></h3><p data-i="card_s_d"></p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ======================================================= ROLE HOME -->
+<div id="rolehome" class="view" hidden>
+  <section class="rh">
+    <div class="rh-art" id="rh-art"></div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-ir="school:rh_s_eb;parents:rh_p_eb;students:rh_u_eb;teachers:rh_t_eb"></p>
+        <h1 data-ir="school:rh_s_h;parents:rh_p_h;students:rh_u_h;teachers:rh_t_h"></h1>
+        <p class="lead" data-ir="school:rh_s_lead;parents:rh_p_lead;students:rh_u_lead;teachers:rh_t_lead"></p>
+        <div class="cta">
+          <a class="btn" href="#topics" data-i="rh_pick"></a>
+          <a class="btn ghost" href="#arcade" data-for="school" data-i="rh_s_cta2"></a>
+          <a class="btn ghost" href="#pa-hub" data-for="parents" data-i="rh_p_cta2"></a>
+          <a class="btn ghost" href="#st-res" data-for="students" data-i="rh_u_cta2"></a>
+          <a class="btn ghost" href="#te-cases" data-for="teachers" data-i="cs_rh_cta"></a>
+          <a class="btn ghost" href="#jp-sec" data-for="teachers" data-i="rh_t_cta2"></a>
+        </div>
+      </div>
+      <div class="rh-side"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <p class="eyebrow" data-i="three_topics"></p>
+      <h2 data-i="rh_pick"></h2>
+      <div class="tcards">
+        <a class="tcard" href="#perception" data-topic="perception">
+          <span class="tfig" id="home-fig-p"></span>
+          <span class="tbody"><span class="tname" data-i="title"></span>
+            <span class="tdesc" data-ir="school:sc_card_p;parents:pa_card_p;students:card_p_d;teachers:te_card_p"></span>
+            <span class="tin" data-ir="school:sc_card_p_in;parents:pa_card_p_in;students:card_p_in;teachers:te_card_p_in"></span>
+            <span class="tgo"><span data-i="card_open"></span> →</span></span>
+        </a>
+        <a class="tcard" href="#thinking" data-topic="thinking">
+          <span class="tfig" id="home-fig-t"></span>
+          <span class="tbody"><span class="tname" data-i="k_title"></span>
+            <span class="tdesc" data-ir="school:sc_card_t;parents:pa_card_t;students:card_t_d;teachers:te_card_t"></span>
+            <span class="tin" data-ir="school:sc_card_t_in;parents:pa_card_t_in;students:card_t_in;teachers:te_card_t_in"></span>
+            <span class="tgo"><span data-i="card_open"></span> →</span></span>
+        </a>
+        <a class="tcard new" href="#speech" data-topic="speech">
+          <span class="tfig"><span id="home-fig-s"></span><span class="newb" data-i="new_b"></span></span>
+          <span class="tbody"><span class="tname" data-i="sp_title"></span>
+            <span class="tdesc" data-ir="school:sc_card_s;parents:pa_card_s;students:card_s_d;teachers:te_card_s"></span>
+            <span class="tin" data-ir="school:sc_card_s_in;parents:pa_card_s_in;students:card_s_in;teachers:te_card_s_in"></span>
+            <span class="tgo"><span data-i="card_open"></span> →</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI assistant promo (all roles) -->
+  <section class="sec" id="ai-promo">
+    <div class="wrap">
+      <div class="ai-promo">
+        <div>
+          <p class="eyebrow" data-i="ai_home_eb"></p>
+          <h2 data-i="ai_home_h"></h2>
+          <p class="intro" data-i="ai_home_p"></p>
+        </div>
+        <div class="ai-ptools" id="ai-promo-tools"></div>
+        <button type="button" class="btn" data-ai-open=""><span data-i="ai_open"></span> →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- school: arcade + badges -->
+  <section class="sec alt" id="arcade" data-for="school">
+    <div class="wrap">
+      <p class="eyebrow" data-i="arc_eb"></p>
+      <h2 data-i="arc_h"></h2>
+      <p class="intro" data-i="arc_intro"></p>
+      <div class="arcade" id="arcade-list"></div>
+      <p class="subh" data-i="badges_h"></p>
+      <div class="badges" id="badges"></div>
+    </div>
+  </section>
+
+  <!-- parents: hub -->
+  <section class="sec alt" id="pa-hub" data-for="parents">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_hub_eb"></p>
+      <h2 data-i="pa_hub_h"></h2>
+      <p class="intro" data-i="pa_hub_intro"></p>
+      <div class="grid2" style="margin-top:26px">
+        <div class="card">
+          <h3 data-i="pa_age_q"></h3>
+          <p class="small" style="margin:4px 0 12px" data-i="pa_age_hint"></p>
+          <div class="agepick" data-agepick></div>
+          <ol class="steps" style="margin-top:18px">
+            <li data-i="pa_step1"></li><li data-i="pa_step2"></li><li data-i="pa_step3"></li>
+          </ol>
+          <div class="cta">
+            <a class="btn sm" href="#speech" data-jump="s-voice" data-i="pa_go_voice"></a>
+            <a class="btn sm ghost" href="#speech" data-jump="s-norms" data-i="pa_go_check"></a>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-i="pa_prog_h"></h3>
+          <p class="small" data-i="pa_prog_hint"></p>
+          <div class="progress" data-progress="all"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <p class="eyebrow" data-i="pa_tod"></p>
+        <p id="tod" style="font:500 1.15rem/1.5 var(--display);margin-top:6px"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- students: resources -->
+  <section class="sec alt" id="st-res" data-for="students">
+    <div class="wrap">
+      <p class="eyebrow" data-i="res_eb"></p>
+      <h2 data-i="res_h"></h2>
+      <p class="intro" data-i="res_intro"></p>
+      <div class="links" data-links="students"></div>
+    </div>
+  </section>
+
+  <!-- teachers: cases with presentations (PSY 344.02) -->
+  <section class="sec" id="te-cases" data-for="teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="cs_eb"></p>
+      <h2 data-i="cs_h"></h2>
+      <p class="intro" data-i="cs_intro"></p>
+      <div id="cases"></div>
+    </div>
+  </section>
+
+  <!-- teachers: jeopardy board + resources -->
+  <section class="sec alt" id="jp-sec" data-for="teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="jp_eb"></p>
+      <h2 data-i="jp_h"></h2>
+      <p class="intro" data-i="jp_intro"></p>
+      <div class="card" style="margin-top:24px"><div id="jp" class="jp"></div></div>
+    </div>
+  </section>
+  <section class="sec" id="te-res" data-for="teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="res_eb"></p>
+      <h2 data-i="te_res_h"></h2>
+      <div class="links" data-links="teachers"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ======================================================= TOPIC: PERCEPTION -->
+<div id="topic-perception" class="view topic" hidden>
+  <section class="hero" id="p-top">
+    <div class="hero-art" data-heroart></div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-ir="school:sc_eb;parents:pa_eb;students:eyebrow;teachers:te_eb"></p>
+        <h1 data-i="title"></h1>
+        <p class="lead" data-ir="students:lead;teachers:te_p_lead;school:sc_p_lead;parents:pa_p_lead"></p>
+        <div class="cta">
+          <a class="btn" href="#theory" data-for="students teachers" data-i="cta_theory"></a>
+          <a class="btn ghost" href="#quiz" data-for="students" data-i="cta_quiz"></a>
+          <a class="btn ghost" href="#plan" data-for="teachers" data-i="te_cta_plan"></a>
+          <a class="btn" href="#p-games" data-for="school" data-i="cta_play"></a>
+          <a class="btn" href="#p-check" data-for="parents" data-i="cta_check"></a>
+          <a class="btn ghost" href="#p-games" data-for="parents" data-i="cta_play_child"></a>
+        </div>
+        <p class="authors" data-for="students teachers"><span data-i="authors"></span>: <b>Aziza, Madina</b></p>
+      </div>
+      <figure class="herofig">
+        <div class="frame" id="herofig"></div>
+        <figcaption><b data-i="fig_cap"></b><span data-i="fig_note"></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="outsec" data-for="students teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="out_h"></p>
+      <ul class="outc"><li data-i="out1"></li><li data-i="out2"></li><li data-i="out3"></li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="p-kids" data-for="school" data-nav="nav_simple">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_simple"></p>
+      <h2 data-i="sc_p_h"></h2>
+      <div class="kcards">
+        <div class="kcard"><div class="ke">🧠</div><h3 data-i="sc_p_k1t"></h3><p data-i="sc_p_k1"></p></div>
+        <div class="kcard"><div class="ke">🧩</div><h3 data-i="sc_p_k2t"></h3><p data-i="sc_p_k2"></p></div>
+        <div class="kcard"><div class="ke">🌀</div><h3 data-i="sc_p_k3t"></h3><p data-i="sc_p_k3"></p></div>
+      </div>
+      <p class="subh" data-i="facts_h"></p>
+      <div class="facts" data-facts="p"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="p-about" data-for="parents" data-nav="pa_nav_about">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_about"></p>
+      <h2 data-i="pa_p_h"></h2>
+      <p class="intro" data-i="pa_p_intro"></p>
+      <div class="norms" data-norms="p"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="theory" data-for="students teachers" data-nav="nav_theory">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_theory"></p>
+      <h2 data-i="th_h"></h2>
+      <p class="intro" data-i="th_intro"></p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab1" aria-controls="p1" aria-selected="true" data-tab="1" data-i="tab1"></button>
+        <button type="button" role="tab" id="tab2" aria-controls="p2" aria-selected="false" data-tab="2" data-i="tab2"></button>
+        <button type="button" role="tab" id="tab3" aria-controls="p3" aria-selected="false" data-tab="3" data-i="tab3"></button>
+        <button type="button" role="tab" id="tab4" aria-controls="p4" aria-selected="false" data-tab="4" data-i="tab4"></button>
+      </div>
+      <div class="panel" id="p1" role="tabpanel" aria-labelledby="tab1">
+        <div class="pipe">
+          <span class="lbl" data-i="pipe_h"></span>
+          <span class="node" data-i="pipe1"></span><span class="node" data-i="pipe2"></span><span class="node" data-i="pipe3"></span><span class="node" data-i="pipe4"></span><span class="node" data-i="pipe5"></span>
+        </div>
+        <div class="duo">
+          <div class="def"><h3 data-i="term_perception"></h3><p data-i="m1_perc"></p></div>
+          <div class="def"><h3 data-i="term_sensation"></h3><p data-i="m1_sens"></p></div>
+        </div>
+        <p class="note" data-i="m1_note"></p>
+        <div class="rows">
+          <div class="row"><h3 data-i="term_objectification"></h3><p data-i="m1_obj"></p></div>
+          <div class="row"><h3 data-i="m1_sech_t"></h3><p data-i="m1_sech"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="p2" role="tabpanel" aria-labelledby="tab2" hidden>
+        <div class="props">
+          <div class="prop"><h3 data-i="p1t"></h3><p data-i="p1"></p><p class="ex"><b data-i="ex"></b><span data-i="e1"></span></p></div>
+          <div class="prop"><h3 data-i="p2t"></h3><p data-i="p2"></p><p class="ex"><b data-i="ex"></b><span data-i="e2"></span></p></div>
+          <div class="prop"><h3 data-i="p3t"></h3><p data-i="p3"></p><p class="ex"><b data-i="ex"></b><span data-i="e3"></span></p></div>
+          <div class="prop"><h3 data-i="p4t"></h3><p data-i="p4"></p><p class="ex"><b data-i="ex"></b><span data-i="e4"></span></p></div>
+          <div class="prop"><h3 data-i="p5t"></h3><p data-i="p5"></p><p class="ex"><b data-i="ex"></b><span data-i="e5"></span></p></div>
+        </div>
+      </div>
+      <div class="panel" id="p3" role="tabpanel" aria-labelledby="tab3" hidden>
+        <div class="rows" style="margin-top:0">
+          <div class="row"><h3 data-i="term_illusion"></h3><p data-i="m3_ill"></p></div>
+          <div class="row"><h3 data-i="term_apperception"></h3><div><p data-i="m3_app"></p>
+            <div class="three" style="margin-top:14px">
+              <div class="mini"><h3 data-i="m3_perm_t"></h3><p data-i="m3_perm"></p></div>
+              <div class="mini"><h3 data-i="m3_temp_t"></h3><p data-i="m3_temp"></p></div>
+            </div></div></div>
+        </div>
+        <p class="subh" data-i="m3_path_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="term_agnosia"></h3><p data-i="m3_agn"></p></div>
+          <div class="mini"><h3 data-i="term_illusion"></h3><p data-i="m3_ill2"></p></div>
+          <div class="mini"><h3 data-i="term_hallucination"></h3><p data-i="m3_hal"></p></div>
+        </div>
+        <p class="edu" data-i="m3_edu"></p>
+      </div>
+      <div class="panel" id="p4" role="tabpanel" aria-labelledby="tab4" hidden>
+        <div class="three">
+          <div class="mini"><h3 data-i="m4_space_t"></h3><p data-i="m4_space"></p></div>
+          <div class="mini"><h3 data-i="m4_time_t"></h3><p data-i="m4_time"></p></div>
+          <div class="mini"><h3 data-i="m4_motion_t"></h3><p data-i="m4_motion"></p></div>
+        </div>
+        <p class="note" data-i="m4_params"></p>
+      </div>
+      <div class="sum"><h3 data-i="sum_h"></h3><p data-i="sum_text"></p></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="lab" data-for="students teachers school" data-nav="nav_lab">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_lab"></p>
+      <h2 data-i="lab_h"></h2>
+      <p class="intro" data-ir="students:lab_intro;teachers:lab_intro;school:sc_lab_intro"></p>
+      <div class="demos">
+        <article class="demo">
+          <h3 data-i="d1t"></h3>
+          <div class="figbox vasebox" id="fig1"></div>
+          <div class="seg" role="group" id="vasectl">
+            <button type="button" data-vm="vm-vase" aria-pressed="false" data-i="vase_vase"></button>
+            <button type="button" data-vm="vm-faces" aria-pressed="false" data-i="vase_faces"></button>
+            <button type="button" data-vm="" aria-pressed="true" data-i="vase_orig"></button>
+          </div>
+          <p data-i="d1p"></p>
+          <button type="button" class="btn ghost reveal" data-r="1"></button>
+          <p class="expl" id="ex1" hidden data-i="d1e"></p>
+        </article>
+        <article class="demo">
+          <h3 data-i="d2t"></h3>
+          <div class="figbox" id="fig2"></div>
+          <p data-i="d2p"></p>
+          <button type="button" class="btn ghost reveal" data-r="2"></button>
+          <p class="expl" id="ex2" hidden data-i="d2e"></p>
+        </article>
+        <article class="demo">
+          <h3 data-i="d3t"></h3>
+          <div class="figbox" id="fig3"></div>
+          <p data-i="d3p"></p>
+          <button type="button" class="btn ghost reveal" data-r="3"></button>
+          <p class="expl" id="ex3" hidden data-i="d3e"></p>
+        </article>
+        <article class="demo">
+          <h3 data-i="d4t"></h3>
+          <div class="figbox" id="fig4"></div>
+          <p data-i="d4p"></p>
+          <button type="button" class="btn ghost reveal" data-r="4"></button>
+          <p class="expl" id="ex4" hidden data-i="d4e"></p>
+        </article>
+      </div>
+      <div class="prac" data-for="students teachers">
+        <div class="box">
+          <h3 data-i="match_h"></h3>
+          <p class="hint" data-i="match_hint"></p>
+          <div id="match"></div>
+          <div class="mfoot"><span id="match-score" aria-live="polite"></span><button type="button" class="btn sm ghost" id="match-new" data-i="match_new"></button></div>
+        </div>
+        <div class="box">
+          <h3 data-i="case_h"></h3>
+          <div id="case"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="p-games" data-nav="nav_games">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_games"></p>
+      <h2 data-ir="school:g_h_kids;parents:g_h_parents;students:g_h_adults;teachers:g_h_class"></h2>
+      <p class="intro" data-ir="school:g_intro_kids;parents:g_intro_parents;students:g_intro_adults;teachers:g_intro_class"></p>
+      <div class="games">
+        <div class="game" data-game="colors" data-for="parents"></div>
+        <div class="game" data-game="shadows" data-for="parents school"></div>
+        <div class="game" data-game="spot" data-for="parents school students teachers"></div>
+        <div class="game" data-game="memory" data-for="parents school students"></div>
+        <div class="game" data-game="schulte" data-for="parents school students teachers"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="p-check" data-for="parents" data-nav="pa_nav_check">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_check"></p>
+      <h2 data-i="pa_check_h"></h2>
+      <p class="intro" data-i="pa_check_intro"></p>
+      <div class="card" style="margin-top:22px" data-check="p"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="p-tips" data-for="parents" data-nav="pa_nav_tips">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_tips"></p>
+      <h2 data-i="pa_tips_h"></h2>
+      <div class="tips" data-tips="p"></div>
+      <div class="redflags" data-flags="p"></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="media" data-for="students teachers school" data-nav="nav_media">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_media"></p>
+      <h2 data-i="media_h"></h2>
+      <div class="links">
+        <div class="lcard" data-emo="🎬">
+          <span class="tag" data-i="vid_k"></span>
+          <h3>11 Оптических Иллюзий, Которые Обманут Ваши Глаза</h3>
+          <p class="src">AdMe · YouTube</p>
+          <p data-i="vid_p"></p>
+          <a class="btn" href="https://youtu.be/dJLyOJrOqRU" target="_blank" rel="noopener"><span data-i="vid_btn"></span> ↗</a>
+        </div>
+        <div class="lcard" data-emo="🎲" data-for="students teachers">
+          <span class="tag" data-i="game_k"></span>
+          <h3>Jeopardy</h3>
+          <p class="src">JeopardyLabs</p>
+          <p data-i="game_p"></p>
+          <a class="btn" href="https://jeopardylabs.net/host/fArqBfHd" target="_blank" rel="noopener"><span data-i="game_btn"></span> ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="plan" data-for="teachers" data-nav="nav_plan">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_plan"></p>
+      <h2 data-i="plan_h"></h2>
+      <ol class="flow">
+        <li><span class="time">0–5 <span data-i="min"></span></span><div><h3 data-i="pl1t"></h3><p data-i="pl1"></p></div></li>
+        <li><span class="time">5–15 <span data-i="min"></span></span><div><h3 data-i="pl2t"></h3><p data-i="pl2"></p></div></li>
+        <li><span class="time">15–25 <span data-i="min"></span></span><div><h3 data-i="pl3t"></h3><p data-i="pl3"></p></div></li>
+        <li><span class="time">25–35 <span data-i="min"></span></span><div><h3 data-i="pl4t"></h3><p data-i="pl4"></p></div></li>
+        <li><span class="time">35–45 <span data-i="min"></span></span><div><h3 data-i="pl5t"></h3><p data-i="pl5"></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec alt" id="quiz" data-for="students teachers" data-nav="nav_test">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_test"></p>
+      <h2 data-i="quiz_h"></h2>
+      <p class="intro" data-i="quiz_intro"></p>
+      <div class="quiz" id="quizbox"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="gloss" data-for="students teachers" data-nav="nav_gloss">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_gloss"></p>
+      <h2 data-i="gloss_h"></h2>
+      <dl class="gl" id="gl"></dl>
+    </div>
+  </section>
+</div>
+
+<!-- ======================================================= TOPIC: THINKING -->
+<div id="topic-thinking" class="view topic" hidden>
+  <section class="hero" id="t-top">
+    <div class="hero-art" data-heroart></div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-ir="school:sc_eb;parents:pa_eb;students:eyebrow;teachers:te_eb"></p>
+        <h1 data-i="k_title"></h1>
+        <p class="lead" data-ir="students:k_lead;teachers:te_t_lead;school:sc_t_lead;parents:pa_t_lead"></p>
+        <div class="cta">
+          <a class="btn" href="#t-theory" data-for="students teachers" data-i="cta_theory"></a>
+          <a class="btn ghost" href="#t-lab" data-for="students teachers" data-i="k_cta_exp"></a>
+          <a class="btn" href="#t-games" data-for="school" data-i="cta_play"></a>
+          <a class="btn ghost" href="#t-lab" data-for="school" data-i="sc_cta_exp"></a>
+          <a class="btn" href="#t-check" data-for="parents" data-i="cta_check"></a>
+          <a class="btn ghost" href="#t-games" data-for="parents" data-i="cta_play_child"></a>
+        </div>
+        <p class="authors" data-for="students teachers"><span data-i="authors"></span>: <b>Aziza, Madina</b></p>
+      </div>
+      <figure class="herofig">
+        <div class="frame" id="t-herofig"></div>
+        <figcaption><b data-i="k_fig_cap"></b><span data-i="k_fig_note"></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="outsec" data-for="students teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="out_h"></p>
+      <ul class="outc"><li data-i="k_out1"></li><li data-i="k_out2"></li><li data-i="k_out3"></li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="t-kids" data-for="school" data-nav="nav_simple">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_simple"></p>
+      <h2 data-i="sc_t_h"></h2>
+      <div class="kcards">
+        <div class="kcard"><div class="ke">🔍</div><h3 data-i="sc_t_k1t"></h3><p data-i="sc_t_k1"></p></div>
+        <div class="kcard"><div class="ke">🧱</div><h3 data-i="sc_t_k2t"></h3><p data-i="sc_t_k2"></p></div>
+        <div class="kcard"><div class="ke">💥</div><h3 data-i="sc_t_k3t"></h3><p data-i="sc_t_k3"></p></div>
+      </div>
+      <p class="subh" data-i="facts_h"></p>
+      <div class="facts" data-facts="t"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-about" data-for="parents" data-nav="pa_nav_about">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_about"></p>
+      <h2 data-i="pa_t_h"></h2>
+      <p class="intro" data-i="pa_t_intro"></p>
+      <div class="norms" data-norms="t"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-theory" data-for="students teachers" data-nav="nav_theory">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_theory"></p>
+      <h2 data-i="k_th_h"></h2>
+      <p class="intro" data-i="k_th_intro"></p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="ktab1" aria-controls="kp1" aria-selected="true" data-ttab="1" data-i="ktab1"></button>
+        <button type="button" role="tab" id="ktab2" aria-controls="kp2" aria-selected="false" data-ttab="2" data-i="ktab2"></button>
+        <button type="button" role="tab" id="ktab3" aria-controls="kp3" aria-selected="false" data-ttab="3" data-i="ktab3"></button>
+        <button type="button" role="tab" id="ktab4" aria-controls="kp4" aria-selected="false" data-ttab="4" data-i="ktab4"></button>
+      </div>
+      <div class="panel" id="kp1" role="tabpanel" aria-labelledby="ktab1">
+        <div class="pipe">
+          <span class="lbl" data-i="k_pipe_h"></span>
+          <span class="node" data-i="k_pipe1"></span><span class="node" data-i="k_pipe2"></span><span class="node" data-i="k_pipe3"></span><span class="node" data-i="k_pipe4"></span><span class="node" data-i="k_pipe5"></span>
+        </div>
+        <div class="duo">
+          <div class="def"><h3 data-i="kt_thinking"></h3><p data-i="kd_thinking"></p></div>
+          <div class="def"><h3 data-i="k_vs_t"></h3><p data-i="k_vs"></p></div>
+        </div>
+        <div class="rows">
+          <div class="row"><h3 data-i="k_r1t"></h3><p data-i="k_r1"></p></div>
+          <div class="row"><h3 data-i="k_r2t"></h3><p data-i="k_r2"></p></div>
+          <div class="row"><h3 data-i="k_r3t"></h3><p data-i="k_r3"></p></div>
+        </div>
+        <p class="subh" data-i="k_forms_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="k_f1t"></h3><p data-i="k_f1"></p></div>
+          <div class="mini"><h3 data-i="k_f2t"></h3><p data-i="k_f2"></p></div>
+          <div class="mini"><h3 data-i="k_f3t"></h3><p data-i="k_f3"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="kp2" role="tabpanel" aria-labelledby="ktab2" hidden>
+        <p class="subh" style="margin-top:0" data-i="k_op_h"></p>
+        <div class="props">
+          <div class="prop"><h3 data-i="k_op1t"></h3><p data-i="k_op1"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e1"></span></p></div>
+          <div class="prop"><h3 data-i="k_op2t"></h3><p data-i="k_op2"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e2"></span></p></div>
+          <div class="prop"><h3 data-i="k_op3t"></h3><p data-i="k_op3"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e3"></span></p></div>
+          <div class="prop"><h3 data-i="k_op4t"></h3><p data-i="k_op4"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e4"></span></p></div>
+          <div class="prop"><h3 data-i="k_op5t"></h3><p data-i="k_op5"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e5"></span></p></div>
+          <div class="prop"><h3 data-i="k_op6t"></h3><p data-i="k_op6"></p><p class="ex"><b data-i="ex"></b><span data-i="k_e6"></span></p></div>
+        </div>
+        <p class="subh" data-i="k_types_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="k_ty1t"></h3><p data-i="k_ty1"></p></div>
+          <div class="mini"><h3 data-i="k_ty2t"></h3><p data-i="k_ty2"></p></div>
+          <div class="mini"><h3 data-i="k_ty3t"></h3><p data-i="k_ty3"></p></div>
+        </div>
+        <p class="subh" data-i="k_cd_h"></p>
+        <div class="duo">
+          <div class="def"><h3 data-i="k_conv_t"></h3><p data-i="k_conv"></p></div>
+          <div class="def"><h3 data-i="k_div_t"></h3><p data-i="k_div"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="kp3" role="tabpanel" aria-labelledby="ktab3" hidden>
+        <p class="subh" style="margin-top:0" data-i="k_w_h"></p>
+        <div class="rows" style="margin-top:0">
+          <div class="row"><h3 data-i="k_ws1t"></h3><p data-i="k_ws1"></p></div>
+          <div class="row"><h3 data-i="k_ws2t"></h3><p data-i="k_ws2"></p></div>
+          <div class="row"><h3 data-i="k_ws3t"></h3><p data-i="k_ws3"></p></div>
+          <div class="row"><h3 data-i="k_ws4t"></h3><p data-i="k_ws4"></p></div>
+        </div>
+        <p class="subh" data-i="k_bar_h"></p>
+        <div class="props">
+          <div class="prop"><h3 data-i="k_b1t"></h3><p data-i="k_b1"></p></div>
+          <div class="prop"><h3 data-i="k_b2t"></h3><p data-i="k_b2"></p></div>
+          <div class="prop"><h3 data-i="k_b3t"></h3><p data-i="k_b3"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="kp4" role="tabpanel" aria-labelledby="ktab4" hidden>
+        <p class="subh" style="margin-top:0" data-i="k_pg_h"></p>
+        <div class="props">
+          <div class="prop"><h3 data-i="k_pg1t"></h3><p data-i="k_pg1"></p></div>
+          <div class="prop"><h3 data-i="k_pg2t"></h3><p data-i="k_pg2"></p></div>
+          <div class="prop"><h3 data-i="k_pg3t"></h3><p data-i="k_pg3"></p></div>
+          <div class="prop"><h3 data-i="k_pg4t"></h3><p data-i="k_pg4"></p></div>
+        </div>
+        <p class="subh" data-i="k_vy_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="k_vy1t"></h3><p data-i="k_vy1"></p></div>
+          <div class="mini"><h3 data-i="k_vy2t"></h3><p data-i="k_vy2"></p></div>
+          <div class="mini"><h3 data-i="k_vy3t"></h3><p data-i="k_vy3"></p></div>
+        </div>
+      </div>
+      <div class="sum"><h3 data-i="sum_h"></h3><p data-i="k_sum_text"></p></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="t-lab" data-for="students teachers school" data-nav="nav_exp">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_exp"></p>
+      <h2 data-i="k_lab_h"></h2>
+      <p class="intro" data-ir="students:k_lab_intro;teachers:k_lab_intro;school:sc_t_lab_intro"></p>
+      <div class="exps">
+        <article class="exp">
+          <div class="guide">
+            <h3 data-i="k_e1t"></h3>
+            <div class="chips"><span class="chip"><b data-i="k_phen"></b>: <span data-i="k_e1ph"></span></span></div>
+            <p class="subh" data-i="k_how"></p>
+            <ol class="steps"><li data-i="k_e1s1"></li><li data-i="k_e1s2"></li><li data-i="k_e1s3"></li></ol>
+            <p class="q"><b data-i="k_q"></b><br><span data-i="k_e1q"></span></p>
+          </div>
+          <div class="tool"><p class="muted" data-i="k_st_how"></p><div id="st"></div></div>
+        </article>
+        <article class="exp">
+          <div class="guide">
+            <h3 data-i="k_e2t"></h3>
+            <div class="chips"><span class="chip"><b data-i="k_aim"></b>: <span data-i="k_e2aim"></span></span></div>
+            <p class="subh" data-i="k_how"></p>
+            <ol class="steps"><li data-i="k_e2s1"></li><li data-i="k_e2s2"></li><li data-i="k_e2s3"></li></ol>
+            <p class="nt"><b data-i="k_note"></b>: <span data-i="k_e2c"></span></p>
+            <p class="q"><b data-i="k_q"></b><br><span data-i="k_e2q"></span></p>
+            <p class="nt" data-i="k_e2n"></p>
+          </div>
+          <div class="tool">
+            <p class="muted" data-i="k_nd_try"></p>
+            <div class="pad" id="nd-pad"></div>
+            <div class="tools2">
+              <button type="button" class="btn sm ghost" id="nd-hint"></button>
+              <button type="button" class="btn sm ghost" id="nd-sol"></button>
+              <button type="button" class="btn sm ghost" id="nd-clear"></button>
+            </div>
+            <p class="expl" id="nd-msg" aria-live="polite" hidden></p>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="guide">
+            <h3 data-i="k_e3t"></h3>
+            <div class="chips"><span class="chip"><b data-i="k_aim"></b>: <span data-i="k_e3aim"></span></span></div>
+            <p class="subh" data-i="k_how"></p>
+            <ol class="steps"><li data-i="k_e3s1"></li><li data-i="k_e3s2"></li><li data-i="k_e3s3"></li></ol>
+            <p class="subh" data-i="k_e3c_h"></p>
+            <ul class="crit"><li data-i="k_e3c1"></li><li data-i="k_e3c2"></li><li data-i="k_e3c3"></li><li data-i="k_e3c4"></li></ul>
+            <p class="q"><b data-i="k_q"></b><br><span data-i="k_e3q"></span></p>
+            <p class="nt" data-i="k_e3n"></p>
+          </div>
+          <div class="tool" id="us"></div>
+        </article>
+        <article class="exp" data-for="students teachers">
+          <div class="guide">
+            <h3 data-i="k_e4t"></h3>
+            <div class="chips">
+              <span class="chip"><b data-i="k_time"></b>: 5–7 <span data-i="min"></span></span>
+              <span class="chip"><b data-i="k_phen"></b>: <span data-i="k_e4ph"></span></span>
+            </div>
+            <p class="subh" data-i="k_how"></p>
+            <ol class="steps"><li data-i="k_e4s1"></li><li data-i="k_e4s2"></li><li data-i="k_e4s3"></li></ol>
+            <p class="q"><b data-i="k_q"></b><br><span data-i="k_e4q"></span></p>
+            <p class="nt"><b data-i="k_note"></b>: <span data-i="k_e4n"></span></p>
+          </div>
+          <div class="tool" id="pr"></div>
+        </article>
+      </div>
+      <div class="prac" data-for="students teachers">
+        <div class="box">
+          <h3 data-i="match_h"></h3>
+          <p class="hint" data-i="match_hint"></p>
+          <div id="t-match"></div>
+          <div class="mfoot"><span id="t-match-score" aria-live="polite"></span><button type="button" class="btn sm ghost" id="t-match-new" data-i="match_new"></button></div>
+        </div>
+        <div class="box">
+          <h3 data-i="case_h"></h3>
+          <div id="t-case"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-games" data-nav="nav_games">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_games"></p>
+      <h2 data-ir="school:g_h_kids;parents:g_h_parents;students:g_h_adults;teachers:g_h_class"></h2>
+      <p class="intro" data-ir="school:g_intro_kids;parents:g_intro_parents;students:g_intro_adults;teachers:g_intro_class"></p>
+      <div class="games">
+        <div class="game" data-game="odd" data-for="parents school"></div>
+        <div class="game" data-game="pattern" data-for="parents school"></div>
+        <div class="game" data-game="story" data-for="parents"></div>
+        <div class="game" data-game="hanoi" data-for="school students teachers"></div>
+        <div class="game" data-game="numlogic" data-for="school students teachers"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="t-check" data-for="parents" data-nav="pa_nav_check">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_check"></p>
+      <h2 data-i="pa_check_h"></h2>
+      <p class="intro" data-i="pa_check_intro"></p>
+      <div class="card" style="margin-top:22px" data-check="t"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-tips" data-for="parents" data-nav="pa_nav_tips">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_tips"></p>
+      <h2 data-i="pa_tips_h"></h2>
+      <div class="tips" data-tips="t"></div>
+      <div class="redflags" data-flags="t"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-plan" data-for="teachers" data-nav="nav_plan">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_plan"></p>
+      <h2 data-i="k_plan_h"></h2>
+      <ol class="flow">
+        <li><span class="time">0–7 <span data-i="min"></span></span><div><h3 data-i="k_pl1t"></h3><p data-i="k_pl1"></p></div></li>
+        <li><span class="time">7–15 <span data-i="min"></span></span><div><h3 data-i="k_pl2t"></h3><p data-i="k_pl2"></p></div></li>
+        <li><span class="time">15–23 <span data-i="min"></span></span><div><h3 data-i="k_pl3t"></h3><p data-i="k_pl3"></p></div></li>
+        <li><span class="time">23–31 <span data-i="min"></span></span><div><h3 data-i="k_pl4t"></h3><p data-i="k_pl4"></p></div></li>
+        <li><span class="time">31–38 <span data-i="min"></span></span><div><h3 data-i="k_pl5t"></h3><p data-i="k_pl5"></p></div></li>
+        <li><span class="time">38–45 <span data-i="min"></span></span><div><h3 data-i="k_pl6t"></h3><p data-i="k_pl6"></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec alt" id="t-quiz" data-for="students teachers" data-nav="nav_test">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_test"></p>
+      <h2 data-i="quiz_h"></h2>
+      <p class="intro" data-i="quiz_intro"></p>
+      <div class="quiz" id="t-quizbox"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="t-gloss" data-for="students teachers" data-nav="nav_gloss">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_gloss"></p>
+      <h2 data-i="gloss_h"></h2>
+      <dl class="gl" id="t-gl"></dl>
+    </div>
+  </section>
+</div>
+
+<!-- ======================================================= TOPIC: SPEECH -->
+<div id="topic-speech" class="view topic" hidden>
+  <section class="hero" id="s-top">
+    <div class="hero-art" data-heroart></div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-ir="school:sc_eb;parents:pa_eb;students:eyebrow;teachers:te_eb"></p>
+        <h1 data-i="sp_title"></h1>
+        <p class="lead" data-ir="students:sp_lead;teachers:te_s_lead;school:sc_s_lead;parents:pa_s_lead"></p>
+        <div class="cta">
+          <a class="btn" href="#s-theory" data-for="students teachers" data-i="cta_theory"></a>
+          <a class="btn ghost" href="#s-quiz" data-for="students" data-i="cta_quiz"></a>
+          <a class="btn ghost" href="#s-diag" data-for="teachers" data-i="te_cta_diag"></a>
+          <a class="btn" href="#s-games" data-for="school" data-i="cta_play"></a>
+          <a class="btn" href="#s-voice" data-for="parents" data-i="cta_voice"></a>
+          <a class="btn ghost" href="#s-norms" data-for="parents" data-i="cta_check"></a>
+        </div>
+        <p class="authors" data-for="students teachers"><span data-i="authors"></span>: <b>Aziza, Madina</b></p>
+      </div>
+      <figure class="herofig">
+        <div class="frame" id="s-herofig"></div>
+        <figcaption><b data-i="sp_fig_cap"></b><span data-i="sp_fig_note"></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="outsec" data-for="students teachers">
+    <div class="wrap">
+      <p class="eyebrow" data-i="out_h"></p>
+      <ul class="outc"><li data-i="s_out1"></li><li data-i="s_out2"></li><li data-i="s_out3"></li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="s-kids" data-for="school" data-nav="nav_simple">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_simple"></p>
+      <h2 data-i="sc_s_h"></h2>
+      <div class="kcards">
+        <div class="kcard"><div class="ke">🗣️</div><h3 data-i="sc_s_k1t"></h3><p data-i="sc_s_k1"></p></div>
+        <div class="kcard"><div class="ke">🤫</div><h3 data-i="sc_s_k2t"></h3><p data-i="sc_s_k2"></p></div>
+        <div class="kcard"><div class="ke">🎤</div><h3 data-i="sc_s_k3t"></h3><p data-i="sc_s_k3"></p></div>
+      </div>
+      <p class="subh" data-i="facts_h"></p>
+      <div class="facts" data-facts="s"></div>
+    </div>
+  </section>
+
+  <!-- parents: norms + checklist -->
+  <section class="sec" id="s-norms" data-for="parents" data-nav="pa_nav_norms">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_norms"></p>
+      <h2 data-i="pa_s_h"></h2>
+      <p class="intro" data-i="pa_s_intro"></p>
+      <div class="norms" data-norms="s"></div>
+      <h3 style="margin-top:40px;font-size:1.5rem" data-i="pa_check_h"></h3>
+      <p class="muted" style="max-width:64ch" data-i="pa_check_intro"></p>
+      <div class="card" style="margin-top:18px" data-check="s"></div>
+    </div>
+  </section>
+
+  <!-- voice check -->
+  <section class="sec alt" id="s-voice" data-for="parents" data-nav="pa_nav_voice">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_voice"></p>
+      <h2 data-i="vc_h"></h2>
+      <p class="intro" data-i="vc_intro"></p>
+      <div class="card" style="margin-top:24px"><div id="voice" class="voice"></div></div>
+      <p class="small" style="margin-top:14px;max-width:72ch" data-i="vc_privacy"></p>
+    </div>
+  </section>
+
+  <section class="sec" id="s-artic" data-for="parents" data-nav="pa_nav_artic">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_artic"></p>
+      <h2 data-i="ar_h"></h2>
+      <p class="intro" data-i="ar_intro"></p>
+      <div class="artic" id="artic"></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="s-tips" data-for="parents" data-nav="pa_nav_tips">
+    <div class="wrap">
+      <p class="eyebrow" data-i="pa_nav_tips"></p>
+      <h2 data-i="pa_tips_h"></h2>
+      <div class="tips" data-tips="s"></div>
+      <div class="redflags" data-flags="s"></div>
+    </div>
+  </section>
+
+  <!-- theory -->
+  <section class="sec" id="s-theory" data-for="students teachers" data-nav="nav_theory">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_theory"></p>
+      <h2 data-i="s_th_h"></h2>
+      <p class="intro" data-i="s_th_intro"></p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="stab1" aria-controls="sp1" aria-selected="true" data-stab="1" data-i="stab1"></button>
+        <button type="button" role="tab" id="stab2" aria-controls="sp2" aria-selected="false" data-stab="2" data-i="stab2"></button>
+        <button type="button" role="tab" id="stab3" aria-controls="sp3" aria-selected="false" data-stab="3" data-i="stab3"></button>
+        <button type="button" role="tab" id="stab4" aria-controls="sp4" aria-selected="false" data-stab="4" data-i="stab4"></button>
+        <button type="button" role="tab" id="stab5" aria-controls="sp5" aria-selected="false" data-stab="5" data-i="stab5"></button>
+      </div>
+      <div class="panel" id="sp1" role="tabpanel" aria-labelledby="stab1">
+        <div class="pipe">
+          <span class="lbl" data-i="s_pipe_h"></span>
+          <span class="node" data-i="s_pipe1"></span><span class="node" data-i="s_pipe2"></span><span class="node" data-i="s_pipe3"></span><span class="node" data-i="s_pipe4"></span><span class="node" data-i="s_pipe5"></span>
+        </div>
+        <div class="duo">
+          <div class="def"><h3 data-i="st_speech"></h3><p data-i="s_def"></p></div>
+          <div class="def"><h3 data-i="s_vs_t"></h3><p data-i="s_vs"></p></div>
+        </div>
+        <p class="subh" data-i="s_fn_h"></p>
+        <div class="props">
+          <div class="prop"><h3 data-i="s_fn1t"></h3><p data-i="s_fn1"></p></div>
+          <div class="prop"><h3 data-i="s_fn2t"></h3><p data-i="s_fn2"></p></div>
+          <div class="prop"><h3 data-i="s_fn3t"></h3><p data-i="s_fn3"></p></div>
+          <div class="prop"><h3 data-i="s_fn4t"></h3><p data-i="s_fn4"></p></div>
+        </div>
+        <p class="subh" data-i="s_brain_h"></p>
+        <div class="rows" style="margin-top:0">
+          <div class="row"><h3 data-i="s_br1t"></h3><p data-i="s_br1"></p></div>
+          <div class="row"><h3 data-i="s_br2t"></h3><p data-i="s_br2"></p></div>
+          <div class="row"><h3 data-i="s_br3t"></h3><p data-i="s_br3"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="sp2" role="tabpanel" aria-labelledby="stab2" hidden>
+        <div class="duo">
+          <div class="def"><h3 data-i="s_ext_t"></h3><p data-i="s_ext"></p></div>
+          <div class="def"><h3 data-i="s_int_t"></h3><p data-i="s_int"></p></div>
+        </div>
+        <p class="subh" data-i="s_types_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="s_ty1t"></h3><p data-i="s_ty1"></p></div>
+          <div class="mini"><h3 data-i="s_ty2t"></h3><p data-i="s_ty2"></p></div>
+          <div class="mini"><h3 data-i="s_ty3t"></h3><p data-i="s_ty3"></p></div>
+          <div class="mini"><h3 data-i="s_ty4t"></h3><p data-i="s_ty4"></p></div>
+        </div>
+        <p class="subh" data-i="s_q_h"></p>
+        <div class="props">
+          <div class="prop"><h3 data-i="s_q1t"></h3><p data-i="s_q1"></p></div>
+          <div class="prop"><h3 data-i="s_q2t"></h3><p data-i="s_q2"></p></div>
+          <div class="prop"><h3 data-i="s_q3t"></h3><p data-i="s_q3"></p></div>
+          <div class="prop"><h3 data-i="s_q4t"></h3><p data-i="s_q4"></p></div>
+        </div>
+      </div>
+      <div class="panel" id="sp3" role="tabpanel" aria-labelledby="stab3" hidden>
+        <p class="note" style="margin-top:0" data-i="s_onto_intro"></p>
+        <ol class="tl">
+          <li><span class="age">0–1</span><h3 data-i="s_on1t"></h3><p data-i="s_on1"></p></li>
+          <li><span class="age">1–3</span><h3 data-i="s_on2t"></h3><p data-i="s_on2"></p></li>
+          <li><span class="age">3–5</span><h3 data-i="s_on3t"></h3><p data-i="s_on3"></p></li>
+          <li><span class="age">5–7</span><h3 data-i="s_on4t"></h3><p data-i="s_on4"></p></li>
+          <li><span class="age">7+</span><h3 data-i="s_on5t"></h3><p data-i="s_on5"></p></li>
+        </ol>
+        <p class="edu" data-i="s_onto_note"></p>
+      </div>
+      <div class="panel" id="sp4" role="tabpanel" aria-labelledby="stab4" hidden>
+        <p class="subh" style="margin-top:0" data-i="s_dg_pr_h"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="s_dp1t"></h3><p data-i="s_dp1"></p></div>
+          <div class="mini"><h3 data-i="s_dp2t"></h3><p data-i="s_dp2"></p></div>
+          <div class="mini"><h3 data-i="s_dp3t"></h3><p data-i="s_dp3"></p></div>
+        </div>
+        <p class="subh" data-i="s_dg_h"></p>
+        <div class="rows" style="margin-top:0">
+          <div class="row"><h3 data-i="s_dg1t"></h3><p data-i="s_dg1"></p></div>
+          <div class="row"><h3 data-i="s_dg2t"></h3><p data-i="s_dg2"></p></div>
+          <div class="row"><h3 data-i="s_dg3t"></h3><p data-i="s_dg3"></p></div>
+          <div class="row"><h3 data-i="s_dg4t"></h3><p data-i="s_dg4"></p></div>
+          <div class="row"><h3 data-i="s_dg5t"></h3><p data-i="s_dg5"></p></div>
+        </div>
+        <p class="note" data-i="s_dg_team"></p>
+      </div>
+      <div class="panel" id="sp5" role="tabpanel" aria-labelledby="stab5" hidden>
+        <p class="note" style="margin-top:0" data-i="s_dis_intro"></p>
+        <p class="subh" data-i="s_dis_h1"></p>
+        <div class="three">
+          <div class="mini"><h3 data-i="st_dyslalia"></h3><p data-i="sd_dyslalia"></p></div>
+          <div class="mini"><h3 data-i="st_dysarthria"></h3><p data-i="sd_dysarthria"></p></div>
+          <div class="mini"><h3 data-i="st_rhinolalia"></h3><p data-i="sd_rhinolalia"></p></div>
+          <div class="mini"><h3 data-i="st_stutter"></h3><p data-i="sd_stutter"></p></div>
+          <div class="mini"><h3 data-i="st_alalia"></h3><p data-i="sd_alalia"></p></div>
+          <div class="mini"><h3 data-i="st_aphasia"></h3><p data-i="sd_aphasia"></p></div>
+        </div>
+        <p class="subh" data-i="s_dis_h2"></p>
+        <div class="duo">
+          <div class="def"><h3 data-i="st_ffn"></h3><p data-i="sd_ffn"></p></div>
+          <div class="def"><h3 data-i="st_onr"></h3><p data-i="sd_onr"></p></div>
+        </div>
+        <p class="subh" data-i="s_dis_h3"></p>
+        <div class="duo">
+          <div class="def"><h3 data-i="st_dyslexia"></h3><p data-i="sd_dyslexia"></p></div>
+          <div class="def"><h3 data-i="st_dysgraphia"></h3><p data-i="sd_dysgraphia"></p></div>
+        </div>
+        <p class="edu" data-i="m3_edu"></p>
+      </div>
+      <div class="sum"><h3 data-i="sum_h"></h3><p data-i="s_sum_text"></p></div>
+    </div>
+  </section>
+
+  <!-- practice -->
+  <section class="sec alt" id="s-lab" data-for="students teachers school" data-nav="nav_practice">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_practice"></p>
+      <h2 data-i="s_lab_h"></h2>
+      <p class="intro" data-ir="students:s_lab_intro;teachers:s_lab_intro;school:sc_s_lab_intro"></p>
+      <div class="games">
+        <div class="game wide" data-game="sorter" data-for="school students teachers"></div>
+      </div>
+      <div class="prac" data-for="students teachers">
+        <div class="box">
+          <h3 data-i="match_h"></h3>
+          <p class="hint" data-i="match_hint"></p>
+          <div id="s-match"></div>
+          <div class="mfoot"><span id="s-match-score" aria-live="polite"></span><button type="button" class="btn sm ghost" id="s-match-new" data-i="match_new"></button></div>
+        </div>
+        <div class="box">
+          <h3 data-i="s_case_h"></h3>
+          <div id="s-case"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="s-games" data-for="school students teachers parents" data-nav="nav_games">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_games"></p>
+      <h2 data-ir="school:g_h_kids;parents:g_h_parents;students:g_h_adults;teachers:g_h_class"></h2>
+      <p class="intro" data-ir="school:g_intro_kids;parents:g_intro_parents;students:g_intro_adults;teachers:g_intro_class"></p>
+      <div class="games">
+        <div class="game" data-game="twister" data-for="school parents students"></div>
+        <div class="game" data-game="anagram" data-for="school students"></div>
+        <div class="game" data-game="chain" data-for="school students teachers parents"></div>
+        <div class="game" data-game="firstsound" data-for="parents school"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="s-media" data-for="students teachers school" data-nav="nav_tests">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_tests"></p>
+      <h2 data-i="s_media_h"></h2>
+      <p class="intro" data-i="s_media_intro"></p>
+      <div class="links" data-links="speech"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="s-diag" data-for="teachers" data-nav="nav_diag">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_diag"></p>
+      <h2 data-i="te_dg_h"></h2>
+      <p class="intro" data-i="te_dg_intro"></p>
+      <div class="grid2" style="margin-top:26px">
+        <div class="card">
+          <span class="tag" data-i="tag_pdf"></span>
+          <h3 style="margin-top:10px">Т.А. Фотекова. Тестовая методика диагностики устной речи младших школьников</h3>
+          <p class="small" style="margin-top:4px" data-i="ru_only"></p>
+          <p style="margin-top:10px" data-i="te_fot_p"></p>
+          <ol class="steps"><li data-i="te_fot1"></li><li data-i="te_fot2"></li><li data-i="te_fot3"></li><li data-i="te_fot4"></li></ol>
+          <div class="cta"><a class="btn" href="https://shkola6megion-r86.gosweb.gosuslugi.ru/netcat_files/userfiles/Testovaya-metodika-diagnostiki-ustnoy-rechi-mladshih-shkolnikov.pdf" target="_blank" rel="noopener"><span data-i="open_pdf"></span> ↗</a></div>
+        </div>
+        <div class="card">
+          <h3 data-i="te_obs_h"></h3>
+          <p class="small" style="margin:4px 0 10px" data-i="te_obs_hint"></p>
+          <ul class="crit"><li data-i="te_obs1"></li><li data-i="te_obs2"></li><li data-i="te_obs3"></li><li data-i="te_obs4"></li><li data-i="te_obs5"></li><li data-i="te_obs6"></li></ul>
+          <p class="note" data-i="te_obs_note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="s-plan" data-for="teachers" data-nav="nav_plan">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_plan"></p>
+      <h2 data-i="s_plan_h"></h2>
+      <ol class="flow">
+        <li><span class="time">0–5 <span data-i="min"></span></span><div><h3 data-i="s_pl1t"></h3><p data-i="s_pl1"></p></div></li>
+        <li><span class="time">5–15 <span data-i="min"></span></span><div><h3 data-i="s_pl2t"></h3><p data-i="s_pl2"></p></div></li>
+        <li><span class="time">15–25 <span data-i="min"></span></span><div><h3 data-i="s_pl3t"></h3><p data-i="s_pl3"></p></div></li>
+        <li><span class="time">25–35 <span data-i="min"></span></span><div><h3 data-i="s_pl4t"></h3><p data-i="s_pl4"></p></div></li>
+        <li><span class="time">35–45 <span data-i="min"></span></span><div><h3 data-i="s_pl5t"></h3><p data-i="s_pl5"></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="s-quiz" data-for="students teachers" data-nav="nav_test">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_test"></p>
+      <h2 data-i="quiz_h"></h2>
+      <p class="intro" data-i="quiz_intro"></p>
+      <div class="quiz" id="s-quizbox"></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="s-gloss" data-for="students teachers" data-nav="nav_gloss">
+    <div class="wrap">
+      <p class="eyebrow" data-i="nav_gloss"></p>
+      <h2 data-i="gloss_h"></h2>
+      <dl class="gl" id="s-gl"></dl>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span data-i="authors"></span>: <b>Aziza, Madina</b></span>
+    <span data-i="eyebrow"></span>
+    <span class="small" data-i="foot_note"></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="js/i18n-core.js"></script>
+<script src="js/i18n-new.js"></script>
+<script src="js/i18n-parents.js"></script>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/core.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/games.js"></script>
+<script src="js/i18n-ai.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
